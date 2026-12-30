@@ -1,0 +1,34 @@
+{
+  "name": "kt6-fullstack",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node start.js",
+    "build": "tsc --noEmit && vite build",
+    "web": "vite",
+    "setup": "node start.js --setup"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@fontsource-variable/montserrat": "^5.2.7",
+    "@fontsource/poppins": "^5.2.7",
+    "axios": "^1.13.5",
+    "bcryptjs": "3.0.3",
+    "express": "^5.2.1",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.0",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.11"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1"
+  }
+}

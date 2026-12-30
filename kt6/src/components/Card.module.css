@@ -1,0 +1,40 @@
+.card, .featured { position: relative; min-width: 0 }
+.card a, .featured a { display: block; border-radius: 15px }
+.photo { overflow: hidden; border-radius: 15px; position: relative; aspect-ratio: 263/180 }
+.photo img { object-fit: cover; width: 100%; height: 100%; transition: transform .35s }
+.card a:hover img, .featured a:hover img { transform: scale(1.05) }
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 8px 18px;
+  background: var(--blue);
+  color: white;
+  border-radius: 0 15px;
+  font-size: 14px;
+}
+.badge b { font-weight: 600 }
+.heart { background: white; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; box-shadow: 0 3px 12px #11274a24 }
+.heart:hover, .heart[aria-pressed=true] { color: #ea3971 }
+.card .heart, .featured .heart { position: absolute; top: 12px; left: 12px }
+.caption { margin-top: 13px }
+.caption h3 { font: 500 20px/1.5 Poppins, sans-serif }
+.caption p { font-size: 14px; color: var(--muted) }
+.featured:first-child { grid-row: span 2 }
+.featured .photo, .featured a { height: 100%; aspect-ratio: auto }
+.featured .badge { padding: 9px 24px; font-size: 15px }
+.featured .caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: 0 0 15px 15px;
+  background: linear-gradient(transparent, #071124bc);
+  padding: 58px 24px 21px;
+  color: white;
+}
+.featured .caption p { color: white }
+@media (max-width: 700px) {
+  .featured:first-child { grid-row: auto }
+  .featured .caption { padding: 50px 18px 17px }
+}
